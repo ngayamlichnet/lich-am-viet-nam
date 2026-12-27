@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch hẹn âm dương 2027 | Tra ngày và tạo lời hẹn</title>
+<meta name="description" content="Lịch âm dương Việt Nam 2027 theo từng tháng. Xem mùng 1, ngày rằm, soạn lời hẹn có cả ngày âm và ngày dương hoặc tải tệp lịch cho điện thoại.">
+<meta name="theme-color" content="#0c2b40">
+<link rel="stylesheet" href="lich.css">
+<script defer src="lich.js"></script>
+</head>
+<body>
+<header>
+<div class="wrap">
+<p class="brand">NGÀY ÂM LỊCH</p>
+<h1>Lịch hẹn âm dương <span>2027</span></h1>
+<p>Chọn ngày để soạn lời hẹn có cả ngày âm và ngày dương.</p>
+</div>
+</header>
+<main class="wrap">
+<noscript>Hãy bật JavaScript để chọn ngày và tạo lịch hẹn. Bạn vẫn có thể đọc hướng dẫn bên dưới.</noscript>
+<div class="work" hidden id="work">
+<section class="book" aria-label="Chọn ngày trong năm 2027">
+<div class="browse">
+<button id="prev" type="button" aria-label="Tháng trước">‹</button>
+<select id="month" aria-label="Chọn tháng dương lịch"></select>
+<button id="next" type="button" aria-label="Tháng sau">›</button>
+</div>
+<div class="week" aria-hidden="true"><b>T2</b><b>T3</b><b>T4</b><b>T5</b><b>T6</b><b>T7</b><b>CN</b></div>
+<div class="days" id="days" role="group" aria-label="Ngày dương và ngày âm"></div>
+<p class="key">Số lớn là ngày dương. Dòng dưới ghi ngày/tháng âm.</p>
+<div id="special" aria-label="Chọn nhanh mùng 1 và ngày rằm"></div>
+</section>
+<section class="note" aria-labelledby="current">
+<div aria-live="polite" aria-atomic="true">
+<p id="weekday"></p>
+<h2 id="current"></h2>
+<p id="lunar"></p>
+</div>
+<label for="task">Việc cần hẹn</label>
+<input type="text" id="task" maxlength="90" value="Lắp cánh cửa và thử khóa" autocomplete="off">
+<div class="clock"><label for="hour">Giờ hẹn tại Việt Nam</label><input id="hour" type="time" value="09:00" required></div>
+<p class="hint">Tệp lịch dành 1 giờ cho cuộc hẹn.</p>
+<p id="msg" aria-label="Nội dung lời hẹn"></p>
+<div class="buttons"><button id="copy" type="button">Sao chép lời hẹn</button><button id="save" type="button">Tải lịch .ics</button></div>
+<p id="response" role="status"></p>
+</section>
+</div>
+<article>
+<h2>Hẹn lắp cửa trước Tết 2027</h2>
+<p>Gia đình chọn ngày 14 tháng Chạp. Bạn nên hẹn thợ vào năm nào? Ngày 14 tháng Chạp năm Bính Ngọ là <strong>thứ Năm, 21/01/2027</strong>. Nếu bạn nhập năm âm lịch 2027, kết quả sẽ là 10/01/2028, tức sau đó gần một năm.</p>
+<h3>Khi bạn chỉ biết ngày âm</h3>
+<p>Dùng công cụ <a href="https://ngayamlich.net/doi-ngay-am-sang-duong/">đổi ngày âm sang dương</a> của Ngày Âm Lịch. Chọn ngày 14, tháng 12, năm 2026. Sau đó chọn 21/01 trên lịch này và điền giờ bạn đã thống nhất với thợ.</p>
+<h3>Chọn ngày dựng khung hay lắp cánh?</h3>
+<p>Nếu đội thợ đến hai lần, hãy tạo hai lời hẹn riêng. Lần đầu ghi rõ việc dựng khung. Lần sau ghi lắp cánh, thử khóa và kiểm tra độ kín. Bài <a href="https://lamphuongdoor.com/tin-tuc/lap-cua-chinh-co-can-xem-ngay-tot-khong">Lắp cửa chính có cần xem ngày tốt không?</a> của Lâm Phương Door giải thích cách chọn mốc phù hợp với tiến độ xây nhà.</p>
+<h2>Vì sao tháng 9 có hai ngày mùng 1?</h2>
+<p>Tháng Tám âm lịch bắt đầu ngày 01/09/2027 và kéo dài 29 ngày. Đến 30/09 đã sang tháng Chín âm lịch. Khi đặt lịch nhắc mùng 1, bạn cần chọn cả hai ngày thay vì lặp lại theo tháng dương.</p>
+</article>
+<footer>
+<p>Lịch Việt Nam theo múi giờ UTC+7, từ 01/01 đến 31/12/2027. Nội dung lời hẹn chỉ được xử lý trên thiết bị của bạn.</p>
+<a href="https://github.com/ngayamlichnet/lich-am-viet-nam">Dữ liệu lịch và mã nguồn trên GitHub</a>
+</footer>
+</main>
+</body>
+</html>
